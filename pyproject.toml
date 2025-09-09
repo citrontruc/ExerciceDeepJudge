@@ -1,0 +1,11 @@
+[project]
+name = "deepjudge-exo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "flake8>=7.2.0",
+    "partial-json-parser>=0.2.1.1.post5",
+    "pytest>=8.3.5",
+]
